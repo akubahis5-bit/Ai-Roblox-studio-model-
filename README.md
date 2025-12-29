@@ -1,2 +1,1 @@
-# Ai-Roblox-studio-model-
-Ai Roblox studio lite Indonesia 
+https://ai.studio/apps/drive/1NKCV5VGbLLuNat2dmH-REDP3OdnJTtZ1?fullscreenApplet=true
